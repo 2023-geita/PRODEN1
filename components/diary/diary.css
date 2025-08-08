@@ -1,0 +1,53 @@
+/* Engagement Bar Responsive Scaling */
+.engagement-bar-segment {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Mobile - smaller bars */
+@media (max-width: 767px) {
+  .engagement-bar-segment {
+    max-height: 12px;
+  }
+}
+
+/* Tablet - medium bars */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .engagement-bar-segment {
+    max-height: 18px;
+  }
+}
+
+/* Desktop - larger bars */
+@media (min-width: 1024px) {
+  .engagement-bar-segment {
+    max-height: 24px;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .engagement-bar-segment {
+    border: 1px solid currentColor;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .engagement-bar-segment {
+    transition: none;
+  }
+}
+
+/* Focus indicators for accessibility */
+.engagement-bar-segment:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Touch target improvements for mobile */
+@media (pointer: coarse) {
+  .engagement-bar-segment {
+    min-height: 24px;
+    min-width: 8px;
+  }
+}
